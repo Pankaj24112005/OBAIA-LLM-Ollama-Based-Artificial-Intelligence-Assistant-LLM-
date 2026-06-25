@@ -199,7 +199,7 @@ Data-Science-Chatbot/
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/data-science-chatbot.git
+git clone https://github.com/Pankaj24112005/OBAIA-LLM-Ollama-Based-Artificial-Intelligence-Assistant-LLM-.git
 
 cd data-science-chatbot
 ```
